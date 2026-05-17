@@ -1,0 +1,15 @@
+https://www.google.com
+https://api.github.com
+https://httpbin.org/status/200
+https://httpbin.org/status/201
+https://httpbin.org/status/301
+https://httpbin.org/status/404
+https://httpbin.org/status/500
+https://httpbin.org/status/503
+https://httpbin.org/delay/2
+https://httpbin.org/delay/10
+https://this-does-not-exist.invalid
+https://192.0.2.1
+https://jsonplaceholder.typicode.com/posts/1
+https://jsonplaceholder.typicode.com/users/1
+https://www.cloudflare.com
